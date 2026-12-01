@@ -369,6 +369,10 @@ img.hero-img{width:100%;object-fit:cover;}
 .offer-tag.super{background:#edf1d9;color:var(--green);}
 .offer-tag.basic{background:#eef0f1;color:#55606b;}
 .offer .tag-row{text-align:center;}
+.offer-img{
+  width:100%;max-width:260px;margin:18px auto 0;
+  border-radius:12px;display:block;
+}
 .offer h3{
   text-align:center;margin-top:18px;
   font-size:23px;font-weight:800;color:var(--navy);line-height:1.2;
