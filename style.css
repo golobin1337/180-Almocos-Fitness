@@ -370,7 +370,7 @@ img.hero-img{width:100%;object-fit:cover;}
 .offer-tag.basic{background:#eef0f1;color:#55606b;}
 .offer .tag-row{text-align:center;}
 .offer-img{
-  width:100%;max-width:260px;margin:18px auto 0;
+  width:100%;max-width:260px;margin:28px auto 4px;
   border-radius:12px;display:block;
 }
 .offer h3{
