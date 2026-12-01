@@ -380,6 +380,15 @@ img.hero-img{width:100%;object-fit:cover;}
 }
 .offer-feats .fc{flex:none;color:var(--green);margin-top:2px;}
 .offer-feats .fc svg{width:17px;height:17px;}
+.not-incl-title{
+  margin-top:22px;font-size:12px;font-weight:700;letter-spacing:1.2px;
+  color:#9aa1a8;text-transform:uppercase;
+}
+.offer-feats.not-incl{margin-top:10px;}
+.offer-feats.not-incl li{color:#a7adb4;font-weight:500;}
+.offer-feats .xc{flex:none;color:#c2c6cc;margin-top:2px;}
+.offer-feats .xc svg{width:17px;height:17px;}
+.offer-feats .gift-ic{flex:none;font-size:16px;line-height:1;margin-top:1px;}
 .bonus-line{
   background:#eef4e2;border-radius:10px;
   padding:12px 14px;margin-top:10px;
